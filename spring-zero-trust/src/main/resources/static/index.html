@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message Feed - Zero Trust</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h2>Message Feed (Zero Trust + Auth0)</h2>
+
+    <button id="loginBtn">Iniciar Sesión</button>
+    <button id="logoutBtn" style="display:none;">Cerrar Sesión</button>
+
+    <p id="userInfo"></p>
+
+    <input type="text" id="messageInput" placeholder="Escribe un mensaje...">
+    <button onclick="sendMessage()">Enviar</button>
+
+    <h3>Últimos mensajes:</h3>
+    <ul id="messagesList"></ul>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+</html>
